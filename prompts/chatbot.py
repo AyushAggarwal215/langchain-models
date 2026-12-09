@@ -1,6 +1,6 @@
 from langchain_huggingface import ChatHuggingFace, HuggingFacePipeline
 from dotenv import load_dotenv
-from langchain_core.messages import HumanMessage, AIMessage
+from langchain_core.messages import HumanMessage, AIMessage, SystemMessage
 load_dotenv()
 
 llm = HuggingFacePipeline.from_model_id(
@@ -14,7 +14,9 @@ model = ChatHuggingFace(
     llm = llm
 )
 
-chat_history = []
+chat_history = [
+    SystemMessage(content="You are a helpful AI assistant.")
+]
 while(True):
     user_input = input("User: ")
     if user_input.lower() == "exit":
