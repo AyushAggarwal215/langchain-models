@@ -1,0 +1,78 @@
+1. What is network traffic analysis?
+
+It is the process of monitoring and examining data packets travelling through a network.
+
+2. What is TCP?
+
+Transmission Control Protocol is a connection-oriented protocol that provides reliable data transmission.
+
+3. What is UDP?
+
+User Datagram Protocol is a connectionless protocol used for faster data transmission without guaranteeing delivery.
+
+4. Difference between TCP and UDP?
+TCP	UDP
+Connection-oriented	Connectionless
+Reliable	No delivery guarantee
+Slower comparatively	Faster comparatively
+Error recovery	No built-in retransmission
+HTTP/HTTPS, FTP	DNS, streaming, gaming
+
+5. What is HTTP?
+
+Hypertext Transfer Protocol is an application-layer protocol used for communication between web browsers and web servers.
+
+6. Which port does HTTP use?
+
+Port 80.
+
+7. Which port does HTTPS use?
+
+Port 443.
+
+8. What is an HTTP GET request?
+
+It is a request used by a client to retrieve information from a web server.
+
+9. What is traceroute?
+
+Traceroute is a network diagnostic tool used to identify the path packets take to reach a destination.
+
+10. Which command did you use for traceroute?
+
+tracert -4 8.8.8.8
+
+11. What is TTL?
+
+Time To Live. It is a field in an IP packet that limits how many router hops the packet can travel.
+
+12. Why does TTL decrease?
+
+Each router decreases the TTL value by one. When it reaches zero, the packet is discarded.
+
+13. What happens when TTL becomes zero?
+
+The router generally sends an ICMP Time Exceeded message to the source.
+
+14. What is the difference between ping and traceroute?
+- Ping checks whether a destination is reachable.
+- Traceroute identifies the intermediate routers along the path.
+15. What is 8.8.8.8?
+
+It is a public DNS resolver address operated by Google.
+
+16. What are ICMP Echo Request and Echo Reply?
+
+Echo Request is sent by the source, and Echo Reply is returned by the destination if it responds.
+
+17. Why do some traceroute hops show request timed out?
+
+Some routers do not respond to traceroute probes or filter diagnostic traffic.
+
+18. What does -4 mean in tracert -4?
+
+It forces traceroute to use IPv4.
+
+19. Which protocols did you analyze in this experiment?
+
+TCP, UDP, HTTP, ICMP and DNS.
